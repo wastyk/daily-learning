@@ -41,8 +41,9 @@
     "words": 538
    },
    "quiz": {
-    "path": "quizzes/2026-12-20/quiz.md",
-    "title": "Weekly geography quiz: week of December 20, 2026"
+    "path": "quizzes/2026-12-20/quiz.json",
+    "title": "Geography quiz: week of December 20, 2026",
+    "questions": 15
    }
   },
   {
@@ -297,8 +298,9 @@
     "words": 409
    },
    "quiz": {
-    "path": "quizzes/2026-12-13/quiz.md",
-    "title": "Weekly geography quiz: week of December 13, 2026"
+    "path": "quizzes/2026-12-13/quiz.json",
+    "title": "Geography quiz: week of December 13, 2026",
+    "questions": 11
    }
   },
   {

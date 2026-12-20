@@ -117,11 +117,15 @@ def main():
         m = DATE.search(p.name)
         if m:
             day(m.group(1))["history"] = {"path": f"history/{p.name}", **history_entry(p)}
-    for p in sorted((CONTENT / "quizzes").glob("*/quiz.md")):
+    for p in sorted((CONTENT / "quizzes").glob("*/quiz.json")):
         m = DATE.search(p.parent.name)
         if m:
-            md = p.read_text(encoding="utf-8")
-            day(m.group(1))["quiz"] = {"path": f"quizzes/{p.parent.name}/quiz.md", "title": title_of(md)}
+            q = json.loads(p.read_text(encoding="utf-8"))
+            day(m.group(1))["quiz"] = {
+                "path": f"quizzes/{p.parent.name}/quiz.json",
+                "title": q.get("title", "Geography quiz"),
+                "questions": len(q.get("countries", [])) + sum(1 for b in q.get("bonus", []) if b.get("choices")),
+            }
 
     index = {
         "days": [days[d] for d in sorted(days, reverse=True)],

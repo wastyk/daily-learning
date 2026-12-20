@@ -404,3 +404,65 @@ body.reading .masthead { display: none; }
   .today-grid .card { margin-bottom: 0; }
   .today-grid .card.news { grid-column: 1 / -1; }
 }
+
+/* Quiz */
+.quizbody { padding-top: 12px; }
+.qhead { margin-bottom: 10px; }
+.qprog { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.qprog span { display: block; height: 100%; background: var(--world); transition: width .25s; }
+.qmeta { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-3); margin-top: 6px; }
+.qfig { margin: 0 0 12px; border-radius: 12px; overflow: hidden; border: 1px solid var(--rule); background: var(--world-soft); }
+.qmap { display: block; width: 100%; height: auto; }
+.qmap .sea { fill: #cfe3e6; }
+.qmap .land { fill: #f4efe6; stroke: #b9b0a2; stroke-width: 0.5; }
+.qmap .quizland { fill: #e8d3b0; }
+.qmap .target { fill: #d0453a; stroke: #fff; stroke-width: 1.2; }
+.qmap .ring { fill: none; stroke: #d0453a; stroke-width: 2.5; stroke-dasharray: 5 4; }
+.qmap .nlabel { font: 600 21px var(--sans); fill: #4a443c; paint-order: stroke; stroke: rgba(255,255,255,.85); stroke-width: 4px; }
+.qmap .pin circle { fill: #fff; stroke: #5b554d; stroke-width: 1.2; }
+.qmap .pin text { font: 700 15px var(--sans); fill: #1f1c18; }
+.qmap .pin.current circle { fill: #d0453a; stroke: #fff; stroke-width: 2; }
+.qmap .pin.current text { fill: #fff; font-size: 18px; }
+.qmap .pin.right circle { fill: #cfe8d2; stroke: #3d7a45; }
+.qmap .pin.wrong circle { fill: #f6d6d1; stroke: #a8362a; }
+@media (prefers-color-scheme: dark) {
+  .qmap .sea { fill: #1b2d30; }
+  .qmap .land { fill: #2c2925; stroke: #4a453e; }
+  .qmap .quizland { fill: #5a4a2f; }
+  .qmap .nlabel { fill: #e6e0d6; stroke: rgba(0,0,0,.7); }
+  .qmap .pin circle { fill: #2c2925; stroke: #b8b1a5; }
+  .qmap .pin text { fill: #eee9e0; }
+  .qmap .pin.right circle { fill: #24412a; }
+  .qmap .pin.wrong circle { fill: #4a2420; }
+}
+.qcard { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
+.qcard h2 { font-family: var(--serif); font-size: 22px; line-height: 1.25; margin: 0 0 12px; }
+.numchip { display: inline-grid; place-items: center; min-width: 30px; height: 30px; padding: 0 6px; border-radius: 15px; background: #d0453a; color: #fff; font-family: var(--sans); font-size: 16px; vertical-align: 2px; }
+.qhint { font-size: 13px; color: var(--ink-3); margin: -4px 0 12px; }
+.choices { display: grid; gap: 8px; }
+.choice {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; min-height: 52px; padding: 10px 14px;
+  border: 1.5px solid var(--rule); border-radius: 12px;
+  background: var(--paper); text-align: left; font-size: 17px; cursor: pointer;
+}
+.choice:not([disabled]):hover { border-color: var(--world); }
+.choice:focus-visible { outline: 3px solid var(--world); outline-offset: 2px; }
+.choice .ck { flex: none; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--rule); font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.choice.right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--card)); }
+.choice.right .ck { background: var(--ok); color: #fff; }
+.choice.wrong { border-color: var(--news); background: color-mix(in srgb, var(--news) 12%, var(--card)); }
+.choice.wrong .ck { background: var(--news); color: #fff; }
+.choice.dim { opacity: .55; }
+.choice[disabled] { cursor: default; color: var(--ink); }
+.feedback p { margin: 12px 0 0; font-family: var(--serif); font-size: 16.5px; color: var(--ink-2); }
+.feedback .ok { color: var(--ok); }
+.feedback .no { color: var(--news); }
+.qnav { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; margin: 4px 0 14px; }
+.btn[disabled] { opacity: .4; cursor: default; }
+.summary { text-align: center; padding: 22px 16px; }
+.bigscore { font-family: var(--serif); font-size: 64px; font-weight: 700; line-height: 1; }
+.bigscore span { font-size: 24px; color: var(--ink-3); margin-left: 6px; }
+.summary h2 { margin: 10px 0 4px; }
+.missrow { width: 100%; background: none; border: 0; border-top: 1px solid var(--rule); text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.list .missrow:first-child { border-top: 0; }

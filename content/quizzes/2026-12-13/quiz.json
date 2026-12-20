@@ -1,0 +1,28 @@
+{
+  "title": "Geography quiz: week of December 13, 2026",
+  "countries": ["Iran", "Colombia", "Israel", "Sudan", "Ukraine", "United Arab Emirates", "Russia", "Oman"],
+  "notes": {
+    "Iran": "Capital: Tehran. It faces Oman across the Strait of Hormuz.",
+    "Colombia": "Capital: Bogotá. It's the only South American country with coasts on both the Pacific and the Caribbean."
+  },
+  "bonus": [
+    {
+      "q": "Which two countries face each other across the Strait of Hormuz?",
+      "choices": ["Iran and Oman", "Iran and Saudi Arabia", "Oman and Yemen", "Iraq and Kuwait"],
+      "answer": 0,
+      "explain": "Oman's Musandam peninsula juts into the strait from the south, cut off from the rest of Oman by the UAE. Iran is on the north shore."
+    },
+    {
+      "q": "What's the name of Russia's separate piece of land on the Baltic Sea, between Poland and Lithuania?",
+      "choices": ["Crimea", "Kaliningrad", "Transnistria", "Karelia"],
+      "answer": 1,
+      "explain": "Kaliningrad was the German city of Königsberg until the Soviet Union took it in 1945."
+    },
+    {
+      "q": "Which country has more pyramids than Egypt?",
+      "choices": ["Mexico", "Peru", "Sudan", "Libya"],
+      "answer": 2,
+      "explain": "Sudan has around 200 or more Nubian pyramids, built by the kings of Kush at places like Meroë. Egypt has well over 100."
+    }
+  ]
+}

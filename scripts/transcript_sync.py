@@ -12,8 +12,10 @@ Usage:
 Each PAGES_DIR holds saved list_events pages (any file names). Files are
 replayed in time order: Write/Edit tool calls, `cat > file <<'EOF'` heredocs,
 simple `sed -i` fixes and small python str.replace fixes. Map PNGs are taken
-from the images the runs looked at with the Read tool. Weekly quiz text is
-taken from the "Weekly quiz" post (never the answer key).
+from the images the runs looked at with the Read tool. Weekly quizzes become
+content/quizzes/DATE/quiz.json: countries from the quiz map command, bonus
+questions from the "Weekly quiz" post (never the answer key), with empty
+choices for the sync to fill in.
 
 Only commands that match a narrow allowlist are replayed, inside a scratch
 folder; anything else is reported and skipped.
@@ -148,6 +150,7 @@ def replay(events, scratch):
     skipped = []
     images = {}
     quiz_posts = {}
+    quiz_countries = {}
     for ts, kind, body in events:
         for x in message_content(body):
             t = x.get("type")
@@ -167,6 +170,13 @@ def replay(events, scratch):
                             p.write_text(s.replace(inp["old_string"], inp.get("new_string", ""), n), encoding="utf-8")
                 elif name == "Bash":
                     cmd = inp.get("command", "")
+                    qm = re.search(r"quiz_map\.py --countries (.+?) --title", cmd)
+                    qd = re.search(r"quizzes/(\d{4}-\d{2}-\d{2})", cmd)
+                    if qm and qd:
+                        try:
+                            quiz_countries[qd.group(1)] = shlex.split(qm.group(1))
+                        except ValueError:
+                            pass
                     heredocs = re.findall(r"cat > (\S+) <<'EOF'\n(.*?)\nEOF", cmd, re.S)
                     wrote = False
                     for fp, text in heredocs:
@@ -203,7 +213,7 @@ def replay(events, scratch):
         p = fp.replace(MNT, scratch)
         os.makedirs(os.path.dirname(p), exist_ok=True)
         Path(p).write_bytes(data)
-    return skipped, quiz_posts
+    return skipped, quiz_posts, quiz_countries
 
 
 def small_png(data):
@@ -222,17 +232,25 @@ def small_png(data):
     return out.getvalue()
 
 
-def quiz_markdown(date, text):
-    body = re.sub(r"^\s*\**Weekly quiz[^\n]*?\.\**\s*", "", text, count=1).strip()
-    body = re.sub(r"\n*Reply whenever.*$", "", body, flags=re.S).strip()
-    body = re.sub(r"^([A-C])\. ", r"- \1. ", body, flags=re.M)
+def quiz_json(date, text, countries):
+    """Quiz data for the site. Bonus questions come without choices: the sync fills those in."""
     from datetime import date as _d
     y, m, d = map(int, date.split("-"))
-    nice = _d(y, m, d).strftime("%B %-d, %Y")
-    return f"# Weekly geography quiz: week of {nice}\n\n![Quiz map](quiz.png)\n\n{body}\n"
+    bonus = []
+    for line in text.splitlines():
+        mm = re.match(r"^\s*(?:- )?[A-E]\.\s+(.+)$", line)
+        if mm:
+            bonus.append({"q": mm.group(1).strip(), "choices": [], "answer": None, "explain": ""})
+    return {
+        "title": f"Geography quiz: week of {_d(y, m, d).strftime('%B %-d, %Y')}",
+        "countries": countries,
+        "notes": {},
+        "bonus": bonus,
+        "needs_choices": True,
+    }
 
 
-def install(scratch, quiz_posts):
+def install(scratch, quiz_posts, quiz_countries):
     changed = []
 
     def put(dest, data, binary=False):
@@ -257,16 +275,11 @@ def install(scratch, quiz_posts):
                 dest = CONTENT / "geography" / d.name / f.name
                 if not dest.exists():
                     put(dest, small_png(f.read_bytes()), binary=True)
-    for d in sorted((s / "geography" / "quizzes").glob("*")):
-        q = d / "quiz.png"
-        dest = CONTENT / "quizzes" / d.name / "quiz.png"
-        if q.exists() and not dest.exists():
-            put(dest, small_png(q.read_bytes()), binary=True)
-    for date, text in quiz_posts.items():
-        if (CONTENT / "quizzes" / date / "quiz.png").exists() or (s / "geography" / "quizzes" / date / "quiz.png").exists():
-            dest = CONTENT / "quizzes" / date / "quiz.md"
-            if not dest.exists():
-                put(dest, quiz_markdown(date, text))
+    for date, countries in quiz_countries.items():
+        dest = CONTENT / "quizzes" / date / "quiz.json"
+        if not dest.exists():
+            q = quiz_json(date, quiz_posts.get(date, ""), countries)
+            put(dest, json.dumps(q, ensure_ascii=False, indent=2) + "\n")
     for p in sorted((s / "history" / "days").glob("*.md")):
         put(CONTENT / "history" / p.name, p.read_text(encoding="utf-8"))
     if (s / "history" / "timeline.md").exists():
@@ -295,8 +308,8 @@ def main(argv):
             dst = Path(scratch, "history", "days", p.name)
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(p, dst)
-        skipped, quiz_posts = replay(events, scratch)
-        changed = install(scratch, quiz_posts)
+        skipped, quiz_posts, quiz_countries = replay(events, scratch)
+        changed = install(scratch, quiz_posts, quiz_countries)
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
     print(f"{len(events)} events read, {len(changed)} files changed")

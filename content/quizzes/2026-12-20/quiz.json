@@ -1,0 +1,25 @@
+{
+  "title": "Geography quiz: week of December 20, 2026",
+  "countries": ["Kuwait", "Serbia", "Vietnam", "Nicaragua", "Belarus", "Nepal", "Qatar", "Romania", "Yemen", "Oman", "Sudan", "Ukraine"],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "What's the capital of Nepal?",
+      "choices": ["Thimphu", "Kathmandu", "Dhaka", "Lhasa"],
+      "answer": 1,
+      "explain": "Kathmandu sits in a valley in the middle of the country. Thimphu is Bhutan's capital, and Lhasa is in Tibet."
+    },
+    {
+      "q": "Which country hosts Al Udeid, the largest US military base in the Middle East?",
+      "choices": ["Bahrain", "Kuwait", "United Arab Emirates", "Qatar"],
+      "answer": 3,
+      "explain": "Al Udeid Air Base is in the desert southwest of Doha. Bahrain hosts the US Navy's Fifth Fleet."
+    },
+    {
+      "q": "Rematch from last week: what's Russia's separate piece of land on the Baltic Sea, between Poland and Lithuania?",
+      "choices": ["Kaliningrad", "Crimea", "Abkhazia", "Transnistria"],
+      "answer": 0,
+      "explain": "Kaliningrad, once the German city of Königsberg."
+    }
+  ]
+}
