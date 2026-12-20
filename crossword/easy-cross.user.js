@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Easy Cross
 // @namespace    https://wastyk.github.io/daily-learning/crossword/
-// @version      1.0.0
+// @version      1.0.1
 // @description  A roomy, phone-friendly solving screen for Cross with Friends, plus a one-tap picker for the day's NYT and LA Times puzzles.
 // @match        https://www.crosswithfriends.com/*
 // @match        https://crosswithfriends.com/*
@@ -54,6 +54,7 @@
 
   function watch(ws) {
     net.ws = ws;
+    try { net.host = new URL(ws.url).host; } catch (e) { /* keep default */ }
     ws.addEventListener('message', (e) => { if (typeof e.data === 'string') inbound(e.data); });
     const send = ws.send;
     ws.send = function (d) {
@@ -110,6 +111,37 @@
     const gid = gidFromPath();
     if (net.ws && net.ws.readyState === 1 && gid) net.ws.send('42' + (net.ack++) + JSON.stringify(['sync_all_game_events', gid]));
   }
+
+  // Backup: if the site's own connection wasn't seen (the add-on started late, or the
+  // site fell back to long-polling), join the game on a connection of our own.
+  let own = null;
+  function connectOwn() {
+    const gid = gidFromPath();
+    if (own || game || !gid) return;
+    const ws = new NativeWS('wss://' + (net.host || 'downforacross-com.onrender.com') + '/socket.io/?EIO=4&transport=websocket');
+    own = ws;
+    let joinAck = null;
+    ws.addEventListener('message', (e) => {
+      const d = String(e.data);
+      if (d === '2') { ws.send('3'); return; }
+      if (d[0] === '0') { ws.send('40'); return; }
+      if (d.startsWith('40')) {
+        net.ws = ws;
+        net.gid = gid;
+        joinAck = net.ack++;
+        ws.send('42' + joinAck + JSON.stringify(['join_game', gid]));
+        return;
+      }
+      if (joinAck !== null && d.startsWith('43' + joinAck + '[')) {
+        joinAck = null; // joined: now ask for the game so far
+        ws.send('42' + (net.ack++) + JSON.stringify(['sync_all_game_events', gid]));
+        return;
+      }
+      inbound(d);
+    });
+    ws.addEventListener('close', () => { if (own === ws) own = null; if (net.ws === ws) net.ws = null; });
+  }
+  function dropOwn() { if (own) { const ws = own; own = null; if (net.ws === ws) net.ws = null; ws.close(); } }
 
   function myId() {
     if (net.me.id) return net.me.id;
@@ -539,6 +571,7 @@
     const gid = gidFromPath();
     if (gid !== ui.gid) {
       ui.gid = gid;
+      dropOwn();
       if (!gid) closeScreen(true);
       else if (store.get('auto', true)) openScreen();
     }
@@ -554,7 +587,11 @@
     store.set('auto', true);
     fab.hidden = true;
     render();
-    setTimeout(() => { if (!game) requestSync(); }, 4000);
+    const gid = ui.gid;
+    const stillWaiting = () => !game && ui.open && ui.gid === gid;
+    setTimeout(() => { if (stillWaiting()) { if (net.ws && net.ws.readyState === 1) requestSync(); else connectOwn(); } }, 3000);
+    setTimeout(() => { if (stillWaiting()) connectOwn(); }, 7000);
+    setTimeout(() => { if (stillWaiting()) els.msg.textContent = 'Still loading. If this doesn’t clear up, reload the page.'; }, 15000);
     layout(true);
   }
 
