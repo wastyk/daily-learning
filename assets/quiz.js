@@ -67,21 +67,28 @@
     return a;
   }
 
-  // One nearby country (plausible), two from countries she has studied, else anywhere.
+  // Three nearby countries, favoring ones of a similar size, so the map is what tells them apart.
   function choicesFor(name, studied, rnd) {
     const f = feature(name);
     const ok = (n) => n !== f.properties.name && !NOT_CHOICES.test(n) && WORLD.byName.has(n);
-    const near = WORLD.features
-      .filter((g) => ok(g.properties.name) && g.area > 2e-6)
-      .map((g) => ({ n: g.properties.name, d: d3.geoDistance(f.centroid, g.centroid) }))
-      .sort((a, b) => a.d - b.d)
-      .slice(0, 5);
-    const picks = new Set();
-    if (near.length) picks.add(near[Math.floor(rnd() * Math.min(3, near.length))].n);
-    const pool = shuffle(studied.filter((n) => ok(n) && !picks.has(n)), rnd);
-    for (const n of pool) { if (picks.size >= 3) break; picks.add(n); }
-    const rest = shuffle(WORLD.features.map((g) => g.properties.name).filter((n) => ok(n) && !picks.has(n) && WORLD.byName.get(n).area > 2e-5), rnd);
-    for (const n of rest) { if (picks.size >= 3) break; picks.add(n); }
+    const cands = WORLD.features
+      .filter((g) => ok(g.properties.name) && g.area > 2e-7)
+      .map((g) => {
+        const dist = d3.geoDistance(f.centroid, g.centroid);
+        const size = Math.abs(Math.log(g.area / f.area));
+        return { n: g.properties.name, dist, score: dist * 2.2 + size * 0.25 };
+      })
+      .filter((c) => c.dist < 0.6)
+      .sort((x, y) => x.score - y.score);
+    const pool = cands.slice(0, 6);
+    const picks = shuffle(pool, rnd).slice(0, 3).map((c) => c.n);
+    if (picks.length < 3) {
+      const more = WORLD.features
+        .filter((g) => ok(g.properties.name) && !picks.includes(g.properties.name) && g.area > 2e-6)
+        .map((g) => ({ n: g.properties.name, d: d3.geoDistance(f.centroid, g.centroid) }))
+        .sort((x, y) => x.d - y.d);
+      for (const m of more) { if (picks.length >= 3) break; picks.push(m.n); }
+    }
     const all = shuffle([f.properties.name, ...picks], rnd);
     return { choices: all.map(show), answer: all.indexOf(f.properties.name) };
   }
@@ -137,50 +144,29 @@
     // Radius (degrees) that holds the whole country, then some room for its neighbors.
     let maxD = 0;
     d3.geoStream(f, { point(x, y) { const d = d3.geoDistance(f.centroid, [x, y]); if (d > maxD) maxD = d; }, lineStart() {}, lineEnd() {}, polygonStart() {}, polygonEnd() {}, sphere() {} });
-    const r = Math.min(70, Math.max(6, (maxD * 180 / Math.PI) * 2.1));
+    const r = Math.min(70, Math.max(4.5, (maxD * 180 / Math.PI) * 1.8));
     const proj = d3.geoAzimuthalEqualArea()
       .rotate([-f.centroid[0], -f.centroid[1]])
       .clipAngle(Math.min(150, r * 2.2))
       .fitExtent([[10, 10], [w - 10, h - 10]], d3.geoCircle().center(f.centroid).radius(r)());
     const path = d3.geoPath(proj);
     const svg = svgEl(w, h, "qmap zoom");
-    svg.setAttribute("aria-label", "Zoomed map of the mystery country, with its neighbors labeled");
+    svg.setAttribute("aria-label", "Zoomed map with the mystery country outlined in red");
     add(svg, "rect", { x: 0, y: 0, width: w, height: h, class: "sea" });
-    const labels = [];
     for (const g of WORLD.features) {
+      if (g === f) continue;
       const d = path(g);
-      if (!d) continue;
-      const isT = g === f;
-      add(svg, "path", { d, class: isT ? "land target" : "land" });
-      if (!isT && !NOT_CHOICES.test(g.properties.name)) {
-        // Label at the middle of the part of the country that's on screen.
-        const b = path.bounds(g);
-        const x0 = Math.max(b[0][0], 0), y0 = Math.max(b[0][1], 0), x1 = Math.min(b[1][0], w), y1 = Math.min(b[1][1], h);
-        const c = proj(g.centroid);
-        const inView = c && c[0] > 40 && c[0] < w - 40 && c[1] > 16 && c[1] < h - 16;
-        const vis = Math.min(x1 - x0, y1 - y0);
-        if (vis > 34) {
-          const pt = inView ? c : [(x0 + x1) / 2, (y0 + y1) / 2];
-          const half = show(g.properties.name).length * 5.8 + 6;
-          labels.push({ x: Math.min(w - half, Math.max(half, pt[0])), y: Math.min(h - 16, Math.max(16, pt[1])), t: show(g.properties.name), size: (x1 - x0) * (y1 - y0) });
-        }
-      }
+      if (d) add(svg, "path", { d, class: "land" });
     }
-    // Small target: ring it so it's easy to spot.
+    const td = path(f);
+    add(svg, "path", { d: td, class: "target-halo" });
+    add(svg, "path", { d: td, class: "target" });
+    // Small country: also circle it so it can't be missed.
     const tb = path.bounds(f);
     const tsize = Math.max(tb[1][0] - tb[0][0], tb[1][1] - tb[0][1]);
-    if (tsize < 40) {
-      const c = proj(f.centroid);
-      add(svg, "circle", { cx: c[0], cy: c[1], r: Math.max(16, tsize * 0.9), class: "ring" });
-    }
-    labels.sort((a, b) => b.size - a.size);
-    const placed = [];
-    for (const l of labels) {
-      const wEst = l.t.length * 11.5 + 10, hEst = 24;
-      const box = [l.x - wEst / 2, l.y - hEst / 2, l.x + wEst / 2, l.y + hEst / 2];
-      if (placed.some((p) => !(box[2] < p[0] || box[0] > p[2] || box[3] < p[1] || box[1] > p[3]))) continue;
-      placed.push(box);
-      add(svg, "text", { x: l.x.toFixed(1), y: l.y.toFixed(1), class: "nlabel", "text-anchor": "middle", dy: "0.35em" }, l.t);
+    if (tsize < 60) {
+      const c = [(tb[0][0] + tb[1][0]) / 2, (tb[0][1] + tb[1][1]) / 2];
+      add(svg, "circle", { cx: c[0], cy: c[1], r: Math.max(24, tsize * 0.75 + 14), class: "ring" });
     }
     host.replaceChildren(svg);
   }
@@ -250,7 +236,7 @@
         ${q.kind === "map" ? `<figure class="qfig overview-fig"></figure>` : ""}
         <div class="qcard">
           <h2>${q.kind === "map" ? `Which country is <span class="numchip">${i + 1}</span>?` : esc(q.q)}</h2>
-          ${q.kind === "map" ? `<figure class="qfig zoom-fig"></figure><p class="qhint">It's the red country. Neighbors are labeled to help you.</p>` : ""}
+          ${q.kind === "map" ? `<figure class="qfig zoom-fig"></figure><p class="qhint">It's the country outlined in red.</p>` : ""}
           <div class="choices" role="group" aria-label="Answer choices">
             ${q.choices.map((c, k) => {
               const cls = !done ? "" : k === q.answer ? "right" : k === picked ? "wrong" : "dim";
