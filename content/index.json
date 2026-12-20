@@ -1,0 +1,849 @@
+{
+ "days": [
+  {
+   "date": "2026-12-20",
+   "news": {
+    "path": "news/2026-12-20.md",
+    "title": "Daily Briefing: Sunday, December 20, 2026",
+    "top": [
+     "Russian drones hit cargo ships in Romanian waters",
+     "The Iran war is spreading to Saudi energy infrastructure",
+     "Hormuz traffic is down about 80%"
+    ],
+    "words": 828
+   },
+   "geography": {
+    "path": "geography/2026-12-20/snippet.md",
+    "title": "🌍 Country snippets: Sunday, December 20, 2026",
+    "countries": [
+     {
+      "name": "Romania",
+      "flag": "🇷🇴",
+      "map": "2026-12-20/romania.png",
+      "capital": "Bucharest, in the south near the Bulgarian border",
+      "why": "Russian drones launched from Crimea struck three merchant ships in Romanian waters near the mouth of the Danube, inside NATO territory. NATO jets scrambled."
+     },
+     {
+      "name": "Yemen",
+      "flag": "🇾🇪",
+      "map": "2026-12-20/yemen.png",
+      "capital": "Sanaa, which the Houthi movement has held since 2014. The internationally recognized government works out of Aden in the south",
+      "why": "The Houthis struck power stations in Saudi Arabia's Jazan province and claimed a strike on a Riyadh refinery, spreading the Iran war to Saudi energy. Eight countries met in Berlin on keeping Hormuz and the Bab al-Mandeb open."
+     }
+    ],
+    "words": 399
+   },
+   "history": {
+    "path": "history/2026-12-20.md",
+    "title": "Sunday wildcard: 1909–1911, the year the House of Lords lost its veto",
+    "wildcard": true,
+    "lede": "In the news this week: On Dec 17, UK Prime Minister Andy Burnham said he will abolish the unelected House of Lords before 2030 and replace it with an elected senate of the nations and regions. Here's the moment that set up that fight.",
+    "words": 538
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-20/quiz.md",
+    "title": "Weekly geography quiz: week of December 20, 2026"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "news": {
+    "path": "news/2026-12-19.md",
+    "title": "Daily Briefing: Saturday, December 19, 2026",
+    "top": [
+     "Iran hit eight ships in one day",
+     "Newsom is pressing ahead on death row",
+     "Luigi Mangione was sentenced to more than 35 years"
+    ],
+    "words": 984
+   },
+   "geography": {
+    "path": "geography/2026-12-19/snippet.md",
+    "title": "🌍 Country snippets: Saturday, December 19, 2026",
+    "countries": [
+     {
+      "name": "Qatar",
+      "flag": "🇶🇦",
+      "map": "2026-12-19/qatar.png",
+      "capital": "Doha, on the east coast",
+      "why": "Every one of Qatar's gas tankers has to pass through the Strait of Hormuz, where Iran hit a record eight ships on Thursday. Its LNG exports have been badly disrupted for much of the war, which pushes up energy prices in Europe and Asia."
+     },
+     {
+      "name": "North Korea",
+      "flag": "🇰🇵",
+      "map": "2026-12-19/north_korea.png",
+      "capital": "Pyongyang, in the west",
+      "why": "At yesterday's Mar-a-Lago summit, Trump and South Korea's President Lee agreed to coordinate on possible US talks with North Korea."
+     }
+    ],
+    "words": 381
+   },
+   "history": {
+    "path": "history/2026-12-19.md",
+    "title": "Around 3500–3200 BCE: The wheel and writing in Sumer",
+    "wildcard": false,
+    "lede": "Today's anchor. In southern Mesopotamia (today's Iraq), Uruk has grown into what may be the world's first true city, with tens of thousands of people by around 3100 BCE. Running a place that big meant tracking grain, beer, sheep and workers' rations. So around",
+    "words": 467
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "news": {
+    "path": "news/2026-12-18.md",
+    "title": "Daily Briefing: Friday, December 18, 2026",
+    "top": [
+     "Congress overrode Trump's veto of the Epstein files bill",
+     "More people left the US than arrived in the past year",
+     "The FDA approved Novo Nordisk's Glemway (CagriSema)"
+    ],
+    "words": 1076
+   },
+   "geography": {
+    "path": "geography/2026-12-18/snippet.md",
+    "title": "🌍 Country snippets: Friday, December 18, 2026",
+    "countries": [
+     {
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "map": "2026-12-18/egypt.png",
+      "capital": "Cairo, where the Nile starts to fan out into its delta",
+      "why": "Egypt will train a new Gaza police force meant to replace Hamas's, a central piece of postwar plans for Gaza."
+     },
+     {
+      "name": "South Korea",
+      "flag": "🇰🇷",
+      "map": "2026-12-18/south_korea.png",
+      "capital": "Seoul, only about 30 miles from the North Korean border",
+      "why": "President Lee Jae-myung meets Trump at Mar-a-Lago today. Earlier this month, parliament impeached the Supreme Court chief justice over fallout from former President Yoon's 2024 martial-law declaration."
+     }
+    ],
+    "words": 380
+   },
+   "history": {
+    "path": "history/2026-12-18.md",
+    "title": "Around 2560 BCE: The Great Pyramid of Giza",
+    "wildcard": false,
+    "lede": "Today's anchor. In Egypt, King Khufu's builders finish the Great Pyramid, about 2.3 million stone blocks stacked 146 m (481 ft) high. It was built by organized, fed and paid work crews, whose village and bakeries archaeologists have dug up next to it, not by e",
+    "words": 437
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "news": {
+    "path": "news/2026-12-17.md",
+    "title": "Daily Briefing: Thursday, December 17, 2026",
+    "top": [
+     "Newsom's attempt to empty California's death row came up one vote short at the state Supreme Court",
+     "The Strait of Hormuz is getting more dangerous",
+     "Google will pay a record $1 billion"
+    ],
+    "words": 1126
+   },
+   "geography": {
+    "path": "geography/2026-12-17/snippet.md",
+    "title": "🌍 Country snippets: Thursday, December 17, 2026",
+    "countries": [
+     {
+      "name": "Philippines",
+      "flag": "🇵🇭",
+      "map": "2026-12-17/philippines.png",
+      "capital": "Manila, on the big northern island of Luzon",
+      "why": "An impeachment court convicted Vice President Sara Duterte of amassing unexplained wealth and barred her from office for life. She's the daughter of former president Rodrigo Duterte, and she was seen as a top contender for president in 2028."
+     },
+     {
+      "name": "Nepal",
+      "flag": "🇳🇵",
+      "map": "2026-12-17/nepal.png",
+      "capital": "Kathmandu, in a valley in the middle of the country",
+      "why": "Israeli artillery killed four Nepalese UN peacekeepers on the Golan Heights. Israel called it inadvertent. Nepal is one of the biggest contributors of troops to UN peacekeeping missions."
+     }
+    ],
+    "words": 379
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "news": {
+    "path": "news/2026-12-16.md",
+    "title": "Daily Briefing: Wednesday, December 16, 2026",
+    "top": [
+     "Four states sued nine AI companies to halt their most advanced models until independent monitors sign off",
+     "The biggest prisoner swap of the war is under way, and so are Russian strikes",
+     "The FDA approved the first blood test that screens for many cancers at once"
+    ],
+    "words": 1136
+   },
+   "geography": {
+    "path": "geography/2026-12-16/snippet.md",
+    "title": "🌍 Country snippets: Wednesday, December 16, 2026",
+    "countries": [
+     {
+      "name": "Belarus",
+      "flag": "🇧🇾",
+      "map": "2026-12-16/belarus.png",
+      "capital": "Minsk, in the center of the country",
+      "why": "The war's biggest prisoner swap, more than 3,000 people, is taking place on Belarusian soil this week, with US envoys attending."
+     },
+     {
+      "name": "Iraq",
+      "flag": "🇮🇶",
+      "map": "2026-12-16/iraq.png",
+      "capital": "Baghdad, on the Tigris River",
+      "why": "Iraq's prime minister ordered three Iran-backed militia brigades disbanded, a sign Baghdad is putting distance between itself and Tehran as the Iran war drags on."
+     }
+    ],
+    "words": 330
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "news": {
+    "path": "news/2026-12-15.md",
+    "title": "Daily Briefing: Tuesday, December 15, 2026",
+    "top": [
+     "The Ukraine truce now covers Christmas too",
+     "The G20 summit in Miami",
+     "Bird flu and seasonal flu are circulating together in Washington and Oregon"
+    ],
+    "words": 1152
+   },
+   "geography": {
+    "path": "geography/2026-12-15/snippet.md",
+    "title": "🌍 Country snippets: Tuesday, December 15, 2026",
+    "countries": [
+     {
+      "name": "Vietnam",
+      "flag": "🇻🇳",
+      "map": "2026-12-15/vietnam.png",
+      "capital": "Hanoi, in the north. The biggest city is Ho Chi Minh City (formerly Saigon), in the south",
+      "why": "At the G20, Trump announced a preliminary trade deal with Vietnam, along with a larger one with India."
+     },
+     {
+      "name": "Nicaragua",
+      "flag": "🇳🇮",
+      "map": "2026-12-15/nicaragua.png",
+      "capital": "Managua, near the Pacific side",
+      "why": "Colombia cut diplomatic ties with Nicaragua and Cuba, following through on a promise its new president made. That connects back to the first snippet (Colombia)."
+     }
+    ],
+    "words": 347
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "news": {
+    "path": "news/2026-12-14.md",
+    "title": "Daily Briefing: Monday, December 14, 2026",
+    "top": [
+     "The Justice Department opened the door to leaving undocumented immigrants out of the census",
+     "The Iran war is heating up again",
+     "Democrats will hold 260 House seats in January"
+    ],
+    "words": 1226
+   },
+   "geography": {
+    "path": "geography/2026-12-14/snippet.md",
+    "title": "🌍 Country snippets: Monday, December 14, 2026",
+    "countries": [
+     {
+      "name": "Kuwait",
+      "flag": "🇰🇼",
+      "map": "2026-12-14/kuwait.png",
+      "capital": "Kuwait City, on Kuwait Bay",
+      "why": "Iran says it attacked Kuwait's Ali Al Salem Air Base, which hosts US forces. That pulls a US ally directly into the war."
+     },
+     {
+      "name": "Serbia",
+      "flag": "🇷🇸",
+      "map": "2026-12-14/serbia.png",
+      "capital": "Belgrade, where the Sava River meets the Danube",
+      "why": "A series of blasts leveled an explosives factory, killing more than a dozen people and injuring about 1,700."
+     }
+    ],
+    "words": 357
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "news": {
+    "path": "news/2026-12-13.md",
+    "title": "Daily Briefing: Sunday, December 13, 2026",
+    "top": [
+     "The Ukraine holiday truces are confirmed",
+     "Iran's winter energy crisis",
+     "A big blood-cancer result at ASH"
+    ],
+    "words": 838
+   },
+   "geography": {
+    "path": "geography/2026-12-13/snippet.md",
+    "title": "🌍 Country snippets: Sunday, December 13, 2026",
+    "countries": [
+     {
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "map": "2026-12-13/russia.png",
+      "capital": "Moscow, in the far west. Most Russians live west of the Urals",
+      "why": "The Kremlin confirmed holiday truces with Ukraine (Dec. 31–Jan. 2 and Jan. 6–8) and the war's largest prisoner swap, tentatively set for Dec. 15–16."
+     },
+     {
+      "name": "Oman",
+      "flag": "🇴🇲",
+      "map": "2026-12-13/oman.png",
+      "capital": "Muscat, on the northeast coast",
+      "why": "Oman shares the Strait of Hormuz with Iran, and Iran claims a tanker hit a naval mine there this week. Any fighting in the strait puts Oman, and the fifth of the world's oil that passes it, right in the middle."
+     }
+    ],
+    "words": 409
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-13/quiz.md",
+    "title": "Weekly geography quiz: week of December 13, 2026"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "news": {
+    "path": "news/2026-12-12.md",
+    "title": "Daily Briefing: Saturday, December 12, 2026",
+    "top": [
+     "The shutdown is averted",
+     "Trump says Putin agreed to holiday ceasefires",
+     "Israel's new prime minister reportedly resisted Netanyahu's push for an immediate strike on Iran"
+    ],
+    "words": 1074
+   },
+   "geography": {
+    "path": "geography/2026-12-12/snippet.md",
+    "title": "🌍 Country snippets: Saturday, December 12, 2026",
+    "countries": [
+     {
+      "name": "Ukraine",
+      "flag": "🇺🇦",
+      "map": "2026-12-12/ukraine.png",
+      "capital": "Kyiv, in the north on the Dnieper River, only about 60 miles from Belarus",
+      "why": "Trump says Putin agreed to holiday ceasefires and a 3,404-person prisoner swap. Russia hasn't confirmed, and its strikes killed at least 32 people the same day."
+     },
+     {
+      "name": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "map": "2026-12-12/uae.png",
+      "capital": "Abu Dhabi. Dubai, the famous one, is a separate emirate about 80 miles up the coast",
+      "why": "Negotiators in Abu Dhabi agreed on this week's prisoner swap. The UAE also sits across the Gulf from Iran in the middle of the US-Iran war. And in the Sudan story from yesterday, it has been accused of arming the RSF, which it denies."
+     }
+    ],
+    "words": 431
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "news": {
+    "path": "news/2026-12-11.md",
+    "title": "Daily Briefing: Friday, December 11, 2026",
+    "top": [
+     "Netanyahu is out",
+     "The shutdown is likely averted, and the Iran fight moves to January",
+     "After hearing Nvidia's CEO behind closed doors, Rep. Jim Himes, the top Democrat on the House Intelligence Committee, called it a \"counterintelligence catastrophe.\""
+    ],
+    "words": 1028
+   },
+   "geography": {
+    "path": "geography/2026-12-11/snippet.md",
+    "title": "🌍 Country snippets: Friday, December 11, 2026",
+    "countries": [
+     {
+      "name": "Israel",
+      "flag": "🇮🇱",
+      "map": "2026-12-11/israel.png",
+      "capital": "Jerusalem, which Israel calls its capital. Its status is disputed, and most countries keep their embassies in Tel Aviv. The US moved its embassy to Jerusalem in 2018",
+      "why": "Gadi Eisenkot, a former army chief, just became prime minister, ending Netanyahu's tenure. Israel is central both to the Iran war and to Gaza."
+     },
+     {
+      "name": "Sudan",
+      "flag": "🇸🇩",
+      "map": "2026-12-11/sudan.png",
+      "capital": "Khartoum, where the Blue Nile and White Nile meet. During the war the government moved to Port Sudan, then announced its return to Khartoum in January 2026",
+      "why": "A UN report found that the RSF killed more than 6,000 people in three days when it captured el-Fasher, the main city in the western Darfur region."
+     }
+    ],
+    "words": 433
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "news": {
+    "path": "news/2026-12-10.md",
+    "title": "Daily Briefing: Thursday, December 10, 2026",
+    "top": [
+     "A shutdown is now a real risk for Friday at midnight",
+     "The Fed raised rates to 4–4.25% and signaled two more hikes in 2027",
+     "Putin says taking all of Donetsk is \"inevitable,\""
+    ],
+    "words": 1198
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "news": {
+    "path": "news/2026-12-09.md",
+    "title": "Morning Briefing: Wednesday, December 9, 2026",
+    "top": [
+     "The Fed is expected to raise interest rates today",
+     "A shutdown deal that would restrict the Iran war is close in the Senate",
+     "Germany elected its first far-right state premier since World War II"
+    ],
+    "words": 1053
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "part": "Part 1: The first civilizations (3500–1200 BCE)",
+   "slices": [
+    {
+     "n": 1,
+     "label": "c. 3500–3200 BCE: The wheel and writing in Sumer"
+    },
+    {
+     "n": 2,
+     "label": "c. 2560 BCE: The Great Pyramid of Giza"
+    },
+    {
+     "n": 3,
+     "label": "c. 2334 BCE: Sargon of Akkad builds the first empire"
+    },
+    {
+     "n": 4,
+     "label": "c. 1900 BCE: The Indus Valley cities decline"
+    },
+    {
+     "n": 5,
+     "label": "c. 1754 BCE: Hammurabi's law code"
+    },
+    {
+     "n": 6,
+     "label": "c. 1600 BCE: Shang China and oracle-bone writing"
+    },
+    {
+     "n": 7,
+     "label": "c. 1350 BCE: Akhenaten, Nefertiti and the Amarna letters"
+    },
+    {
+     "n": 8,
+     "label": "c. 1200 BCE: The Bronze Age collapse"
+    }
+   ]
+  },
+  {
+   "part": "Part 2: The Axial Age and classical empires (1000 BCE–200 CE)",
+   "slices": [
+    {
+     "n": 9,
+     "label": "c. 1000 BCE: King David's Israel, Phoenician alphabet, Olmecs"
+    },
+    {
+     "n": 10,
+     "label": "776 BCE: First Olympic Games, rise of the Greek polis"
+    },
+    {
+     "n": 11,
+     "label": "c. 550 BCE: Cyrus the Great and the Persian Empire"
+    },
+    {
+     "n": 12,
+     "label": "c. 500 BCE: Buddha, Confucius, Athenian democracy, the Roman Republic"
+    },
+    {
+     "n": 13,
+     "label": "431 BCE: The Peloponnesian War and Socrates"
+    },
+    {
+     "n": 14,
+     "label": "323 BCE: Alexander the Great dies"
+    },
+    {
+     "n": 15,
+     "label": "c. 260 BCE: Emperor Ashoka turns to Buddhism"
+    },
+    {
+     "n": 16,
+     "label": "221 BCE: Qin Shi Huang unifies China"
+    },
+    {
+     "n": 17,
+     "label": "202 BCE: Han dynasty begins; Hannibal defeated"
+    },
+    {
+     "n": 18,
+     "label": "44 BCE: Julius Caesar assassinated"
+    },
+    {
+     "n": 19,
+     "label": "c. 30 CE: Jesus of Nazareth; Rome under Tiberius"
+    },
+    {
+     "n": 20,
+     "label": "117 CE: Rome at its largest; the Silk Road at full flow"
+    },
+    {
+     "n": 21,
+     "label": "c. 200 CE: Teotihuacan rises; Han China falls apart"
+    }
+   ]
+  },
+  {
+   "part": "Part 3: Faiths, migrations and the medieval world (300–1450)",
+   "slices": [
+    {
+     "n": 22,
+     "label": "313 CE: Constantine legalizes Christianity"
+    },
+    {
+     "n": 23,
+     "label": "476: The Western Roman Empire falls"
+    },
+    {
+     "n": 24,
+     "label": "c. 550: Justinian, the Plague of Justinian, Gupta India's golden age"
+    },
+    {
+     "n": 25,
+     "label": "618: The Tang dynasty"
+    },
+    {
+     "n": 26,
+     "label": "632: Muhammad dies; Islam spreads"
+    },
+    {
+     "n": 27,
+     "label": "732–751: Tours and Talas, the limits of the caliphate"
+    },
+    {
+     "n": 28,
+     "label": "c. 800: Charlemagne crowned; Baghdad's House of Wisdom"
+    },
+    {
+     "n": 29,
+     "label": "c. 900: Classic Maya collapse"
+    },
+    {
+     "n": 30,
+     "label": "c. 1000: Vikings in Vinland; Song China; The Tale of Genji"
+    },
+    {
+     "n": 31,
+     "label": "1066: The Norman Conquest"
+    },
+    {
+     "n": 32,
+     "label": "1096: The First Crusade"
+    },
+    {
+     "n": 33,
+     "label": "c. 1150: Angkor Wat and Cahokia"
+    },
+    {
+     "n": 34,
+     "label": "1206: Genghis Khan unites the Mongols"
+    },
+    {
+     "n": 35,
+     "label": "1215: Magna Carta"
+    },
+    {
+     "n": 36,
+     "label": "1258: Mongols sack Baghdad"
+    },
+    {
+     "n": 37,
+     "label": "1324: Mansa Musa's pilgrimage to Mecca"
+    },
+    {
+     "n": 38,
+     "label": "1347: The Black Death"
+    },
+    {
+     "n": 39,
+     "label": "1405: Zheng He's treasure fleets"
+    },
+    {
+     "n": 40,
+     "label": "1440: Gutenberg's printing press"
+    }
+   ]
+  },
+  {
+   "part": "Part 4: The world connects (1450–1750)",
+   "slices": [
+    {
+     "n": 41,
+     "label": "1453: Constantinople falls to the Ottomans"
+    },
+    {
+     "n": 42,
+     "label": "1492: Columbus reaches the Americas; Granada falls"
+    },
+    {
+     "n": 43,
+     "label": "1498: Vasco da Gama reaches India"
+    },
+    {
+     "n": 44,
+     "label": "1517: Luther's 95 Theses"
+    },
+    {
+     "n": 45,
+     "label": "1521: Tenochtitlan falls; Magellan's voyage"
+    },
+    {
+     "n": 46,
+     "label": "1526: Babur founds the Mughal Empire"
+    },
+    {
+     "n": 47,
+     "label": "c. 1550: The Columbian Exchange and silver from Potosí"
+    },
+    {
+     "n": 48,
+     "label": "1588: The Spanish Armada; Hideyoshi unifies Japan"
+    },
+    {
+     "n": 49,
+     "label": "1600: The East India Companies are founded"
+    },
+    {
+     "n": 50,
+     "label": "1619: Enslaved Africans arrive in Virginia; the Atlantic slave trade grows"
+    },
+    {
+     "n": 51,
+     "label": "1644: The Qing conquer China"
+    },
+    {
+     "n": 52,
+     "label": "1648: The Peace of Westphalia and the modern state"
+    },
+    {
+     "n": 53,
+     "label": "1687: Newton's Principia and the Scientific Revolution"
+    },
+    {
+     "n": 54,
+     "label": "c. 1700: Peter the Great, Louis XIV, the Mughals at their peak"
+    }
+   ]
+  },
+  {
+   "part": "Part 5: Revolutions (1750–1914)",
+   "slices": [
+    {
+     "n": 55,
+     "label": "1757: Battle of Plassey; Britain takes hold of India"
+    },
+    {
+     "n": 56,
+     "label": "1769: Watt's steam engine and the Industrial Revolution"
+    },
+    {
+     "n": 57,
+     "label": "1776: American independence and Adam Smith's Wealth of Nations"
+    },
+    {
+     "n": 58,
+     "label": "1789: The French Revolution"
+    },
+    {
+     "n": 59,
+     "label": "1804: Haiti's independence; Napoleon crowned"
+    },
+    {
+     "n": 60,
+     "label": "1815: Waterloo, the Congress of Vienna, Tambora's \"year without a summer\""
+    },
+    {
+     "n": 61,
+     "label": "1825: Latin American independence and the first railways"
+    },
+    {
+     "n": 62,
+     "label": "1839: The Opium War"
+    },
+    {
+     "n": 63,
+     "label": "1848: Revolutions in Europe and The Communist Manifesto"
+    },
+    {
+     "n": 64,
+     "label": "1859: Darwin's Origin of Species"
+    },
+    {
+     "n": 65,
+     "label": "1861–65: The US Civil War"
+    },
+    {
+     "n": 66,
+     "label": "1868: Japan's Meiji Restoration"
+    },
+    {
+     "n": 67,
+     "label": "1876: The telephone, electric light and the Second Industrial Revolution"
+    },
+    {
+     "n": 68,
+     "label": "1884: The Berlin Conference and the Scramble for Africa"
+    },
+    {
+     "n": 69,
+     "label": "1903: The Wright brothers; Einstein's 1905 papers"
+    },
+    {
+     "n": 70,
+     "label": "1911: China's last emperor falls"
+    }
+   ]
+  },
+  {
+   "part": "Part 6: The world wars (1914–1945)",
+   "slices": [
+    {
+     "n": 71,
+     "label": "1914: World War I begins"
+    },
+    {
+     "n": 72,
+     "label": "1917: The Russian Revolution"
+    },
+    {
+     "n": 73,
+     "label": "1918: The flu pandemic and the end of empires"
+    },
+    {
+     "n": 74,
+     "label": "1919: Versailles, the League of Nations, Gandhi's rise"
+    },
+    {
+     "n": 75,
+     "label": "1922: Mussolini, the Soviet Union, the Ottoman end"
+    },
+    {
+     "n": 76,
+     "label": "1929: The Great Crash (ties to Freedom from Fear)"
+    },
+    {
+     "n": 77,
+     "label": "1933: Hitler and FDR take power the same year"
+    },
+    {
+     "n": 78,
+     "label": "1937: Japan invades China"
+    },
+    {
+     "n": 79,
+     "label": "1939: World War II begins"
+    },
+    {
+     "n": 80,
+     "label": "1941: Pearl Harbor and Operation Barbarossa"
+    },
+    {
+     "n": 81,
+     "label": "1945: The atomic bomb, the UN, the war ends"
+    }
+   ]
+  },
+  {
+   "part": "Part 7: The Cold War and decolonization (1945–1991)",
+   "slices": [
+    {
+     "n": 82,
+     "label": "1947: India and Pakistan independence; the Truman Doctrine"
+    },
+    {
+     "n": 83,
+     "label": "1948: Israel founded; the Marshall Plan; the Universal Declaration of Human Rights"
+    },
+    {
+     "n": 84,
+     "label": "1949: Mao's China; NATO; the Soviet bomb"
+    },
+    {
+     "n": 85,
+     "label": "1950: The Korean War"
+    },
+    {
+     "n": 86,
+     "label": "1955: Bandung, Montgomery bus boycott, the Warsaw Pact"
+    },
+    {
+     "n": 87,
+     "label": "1957: Sputnik; Ghana's independence"
+    },
+    {
+     "n": 88,
+     "label": "1960: The Year of Africa; the Pill"
+    },
+    {
+     "n": 89,
+     "label": "1962: The Cuban Missile Crisis"
+    },
+    {
+     "n": 90,
+     "label": "1966: Mao's Cultural Revolution"
+    },
+    {
+     "n": 91,
+     "label": "1968: A year of protest worldwide"
+    },
+    {
+     "n": 92,
+     "label": "1969: The Moon landing and ARPANET"
+    },
+    {
+     "n": 93,
+     "label": "1973: The oil shock"
+    },
+    {
+     "n": 94,
+     "label": "1979: Iran's revolution, Deng's reforms, Thatcher, Afghanistan"
+    },
+    {
+     "n": 95,
+     "label": "1989: The Berlin Wall falls; Tiananmen"
+    },
+    {
+     "n": 96,
+     "label": "1991: The Soviet Union ends; the World Wide Web"
+    }
+   ]
+  },
+  {
+   "part": "Part 8: Our world (1991–today)",
+   "slices": [
+    {
+     "n": 97,
+     "label": "1994: Rwanda; Mandela elected; NAFTA"
+    },
+    {
+     "n": 98,
+     "label": "2001: September 11; China joins the WTO"
+    },
+    {
+     "n": 99,
+     "label": "2007–08: The iPhone and the financial crisis"
+    },
+    {
+     "n": 100,
+     "label": "2011: The Arab Spring"
+    },
+    {
+     "n": 101,
+     "label": "2020: COVID-19"
+    },
+    {
+     "n": 102,
+     "label": "Today: how the threads come together"
+    }
+   ]
+  }
+ ]
+}
