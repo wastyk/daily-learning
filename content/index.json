@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "news": {
+    "path": "news/2026-12-21.md",
+    "title": "Daily Briefing: Monday, December 21, 2026",
+    "top": [
+     "The defense bill failed in the Senate, 56–42",
+     "Congress approved a short FISA extension, a major health package and unanimous AI chip export controls",
+     "The Gulf war is reaching ports"
+    ],
+    "words": 1055
+   },
+   "geography": {
+    "path": "geography/2026-12-21/snippet.md",
+    "title": "🌍 Country snippets: Monday, December 21, 2026",
+    "countries": [
+     {
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦",
+      "map": "2026-12-21/saudi_arabia.png",
+      "capital": "Riyadh, in the center of the country",
+      "why": "The Iran war has reached Saudi soil. A Houthi strike on the port of Jazan killed a Filipino worker, after earlier strikes on Saudi power stations, and the Saudi-led coalition is hitting back at ships bound for Houthi ports."
+     },
+     {
+      "name": "Bulgaria",
+      "flag": "🇧🇬",
+      "map": "2026-12-21/bulgaria.png",
+      "capital": "Sofia, in the west near the Serbian border",
+      "why": "Russian drone attacks on ships near Romania's coast also raised alarms in neighboring Bulgaria, which shares the Black Sea coastline. The EU pledged €70 million for Black Sea security, and the Kremlin says its holiday truce won't cover the Black Sea."
+     }
+    ],
+    "words": 396
+   },
+   "history": {
+    "path": "history/2026-12-21.md",
+    "title": "Around 2334 BCE: Sargon of Akkad builds the first empire",
+    "wildcard": false,
+    "lede": "Today's anchor. About 200 years after the Great Pyramid (slice 2), a man named Sargon rose from a job as cupbearer to the king of Kish, a Sumerian city, to conqueror of all of Mesopotamia. Starting around 2334 BCE, he defeated Uruk's king and the other Sumeria",
+    "words": 514
+   }
+  },
+  {
    "date": "2026-12-20",
    "news": {
     "path": "news/2026-12-20.md",
