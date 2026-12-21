@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Easy Cross
 // @namespace    https://wastyk.github.io/daily-learning/crossword/
-// @version      1.0.1
+// @version      1.0.2
 // @description  A roomy, phone-friendly solving screen for Cross with Friends, plus a one-tap picker for the day's NYT and LA Times puzzles.
 // @match        https://www.crosswithfriends.com/*
 // @match        https://crosswithfriends.com/*
@@ -449,7 +449,9 @@
   .ec-c.o{box-shadow:inset 0 0 0 3px var(--oc)}
   .ec-c.rb .v{color:var(--accent)}
   .ec-zoom{position:absolute;right:8px;bottom:8px;display:flex;flex-direction:column;gap:6px;z-index:2}
-  .ec-zoom button{width:44px;height:44px;border-radius:50%;background:var(--bg);box-shadow:0 1px 4px rgba(0,0,0,.35);font-size:22px;font-weight:600}
+  .ec-zoom button{width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--bg) 35%,transparent);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);color:color-mix(in srgb,var(--ink) 60%,transparent);font-size:22px;font-weight:600;transition:background .15s,color .15s}
+  .ec-zoom button:active,.ec-zoom button:focus-visible{background:var(--bg);color:var(--ink)}
+  @media (hover:hover){.ec-zoom button:hover{background:var(--bg);color:var(--ink)}}
   .ec-msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);text-align:center;padding:24px}
   .ec-kb{padding:6px 3px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--ink) 6%,var(--bg));display:flex;flex-direction:column;gap:7px}
   .ec-kb .row{display:flex;gap:5px;justify-content:center}
