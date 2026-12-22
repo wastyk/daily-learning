@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "news": {
+    "path": "news/2026-12-22.md",
+    "title": "Daily Briefing: Tuesday, December 22, 2026",
+    "top": [
+     "Trump meets Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago today",
+     "The chip export bill is on Trump's desk",
+     "The Christmas truce is close, but Zelenskyy warns Russia is preparing missile strikes before it starts"
+    ],
+    "words": 983
+   },
+   "geography": {
+    "path": "geography/2026-12-22/snippet.md",
+    "title": "🌍 Country snippets: Tuesday, December 22, 2026",
+    "countries": [
+     {
+      "name": "Syria",
+      "flag": "🇸🇾",
+      "map": "2026-12-22/syria.png",
+      "capital": "Damascus, one of the oldest continuously inhabited cities in the world",
+      "why": "Syria is on the agenda for today's Trump–Eisenkot meeting at Mar-a-Lago, along with Iran and Gaza, as part of talks on expanding Israel's regional peace deals."
+     },
+     {
+      "name": "Taiwan",
+      "flag": "🇹🇼",
+      "map": "2026-12-22/taiwan.png",
+      "capital": "Taipei, at the island's northern tip",
+      "why": "Congress sent Trump a bill locking AI chip export controls into law, aimed mainly at keeping advanced chips from China. Almost all of those chips are made in Taiwan, which is why it's at the center of US–China tech rivalry."
+     }
+    ],
+    "words": 385
+   },
+   "history": {
+    "path": "history/2026-12-22.md",
+    "title": "Around 1900 BCE: The Indus Valley cities fade away",
+    "wildcard": false,
+    "lede": "Today's anchor. Remember Harappa and Mohenjo-daro from the pyramid snippet (slice 2), with their grid streets and covered drains? Around 1900 BCE they start emptying out. Nobody burned them down. Over a few centuries, people slowly left the big cities for smal",
+    "words": 516
+   }
+  },
+  {
    "date": "2026-12-21",
    "news": {
     "path": "news/2026-12-21.md",
