@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "news": {
+    "path": "news/2026-12-23.md",
+    "title": "Daily Briefing: Wednesday, December 23, 2026",
+    "top": [
+     "Trump says there is \"no immediate plan\" for new action against Iran",
+     "Russia fired about 15 ballistic missiles at Kyiv just before midnight",
+     "Trump on the chip export bill Congress passed unanimously: \"We'll see.\""
+    ],
+    "words": 1045
+   },
+   "geography": {
+    "path": "geography/2026-12-23/snippet.md",
+    "title": "🌍 Country snippets: Wednesday, December 23, 2026",
+    "countries": [
+     {
+      "name": "China",
+      "flag": "🇨🇳",
+      "map": "2026-12-23/china.png",
+      "capital": "Beijing, in the northeast. Shanghai is the biggest city",
+      "why": "Trump hasn't decided whether to sign the chip export bill, which would bar the most powerful Nvidia chips from Chinese firms. Western drugmakers are also licensing more new medicines from Chinese labs, like AbbVie's obesity-drug deal this week."
+     },
+     {
+      "name": "Moldova",
+      "flag": "🇲🇩",
+      "map": "2026-12-23/moldova.png",
+      "capital": "Chișinău, in the center",
+      "why": "Russia fired about 15 ballistic missiles at Kyiv just before the Christmas truce. Moldova sits right on Ukraine's southwest border, and Russian drones and missiles have crossed its airspace during the war."
+     }
+    ],
+    "words": 376
+   },
+   "history": {
+    "path": "history/2026-12-23.md",
+    "title": "Around 1754 BCE: Hammurabi's law code",
+    "wildcard": false,
+    "lede": "Today's anchor. About 150 years after the Indus cities started fading (slice 4), Hammurabi, king of Babylon, has turned a small city-state into the main power in Mesopotamia, the same land Sargon united 600 years earlier (slice 3). To show he is a just king, h",
+    "words": 538
+   }
+  },
+  {
    "date": "2026-12-22",
    "news": {
     "path": "news/2026-12-22.md",
