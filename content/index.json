@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "news": {
+    "path": "news/2026-12-24.md",
+    "title": "Daily Briefing: Thursday, December 24, 2026 (Christmas Eve)",
+    "top": [
+     "The first US-brokered Ukraine truce is in effect",
+     "Trump says the chip export bill could cause \"a large-scale trade war, and worse.\"",
+     "Trump told Iran to \"surrender\" or face a US decision in January"
+    ],
+    "words": 956
+   },
+   "geography": {
+    "path": "geography/2026-12-24/snippet.md",
+    "title": "🌍 Country snippets: Thursday, December 24, 2026",
+    "countries": [
+     {
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "map": "2026-12-24/panama.png",
+      "capital": "Panama City, on the Pacific side at the canal's mouth",
+      "why": "The US Navy disabled the Panama-flagged M/V Ken G in the Gulf of Oman while enforcing the Iran blockade. A ship flying Panama's flag can be almost anyone's ship."
+     },
+     {
+      "name": "Turkey (Türkiye)",
+      "flag": "🇹🇷",
+      "map": "2026-12-24/turkey.png",
+      "capital": "Ankara, in the center. Istanbul, the biggest city, isn't the capital",
+      "why": "The Black Sea is left out of the Ukraine truce, and Turkey guards the only way in or out. Istanbul hosted the 2022 grain deal that is the model for the UN's Hormuz shipping plan. Turkey also borders Iran."
+     }
+    ],
+    "words": 379
+   },
+   "history": {
+    "path": "history/2026-12-24.md",
+    "title": "Around 1600 BCE: Shang China and oracle-bone writing",
+    "wildcard": false,
+    "lede": "Today's anchor. Around 1600 BCE, on the Yellow River plain, the Shang dynasty takes over from the Erlitou culture (slice 4). It's the first Chinese dynasty that we know about from its own writing. Shang kings ruled with bronze weapons, chariots (which reached ",
+    "words": 551
+   }
+  },
+  {
    "date": "2026-12-23",
    "news": {
     "path": "news/2026-12-23.md",
