@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "news": {
+    "path": "news/2026-12-25.md",
+    "title": "Daily Briefing: Friday, December 25, 2026 (Christmas Day)",
+    "top": [
+     "Ukraine's Christmas truce is mostly holding",
+     "Trump reversed course and says he'll sign the chip export bill",
+     "King tides brought only minor coastal flooding in SoCal on Christmas Eve"
+    ],
+    "words": 699
+   },
+   "geography": {
+    "path": "geography/2026-12-25/snippet.md",
+    "title": "🌍 Country snippets: Friday, December 25, 2026 🎄",
+    "countries": [
+     {
+      "name": "India",
+      "flag": "🇮🇳",
+      "map": "2026-12-25/india.png",
+      "capital": "New Delhi, in the north. Mumbai is the financial center",
+      "why": "A tanker hit off Oman had 13 Indian crew, and two are missing. India relies heavily on oil and gas shipped through Hormuz, so the blockade hits it hard."
+     },
+     {
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "map": "2026-12-25/poland.png",
+      "capital": "Warsaw, in the east-center",
+      "why": "Poland is one of the countries pushing to extend the Christmas truce, which expires tonight. It shares a long border with both Ukraine and Belarus."
+     }
+    ],
+    "words": 356
+   },
+   "history": {
+    "path": "history/2026-12-25.md",
+    "title": "Around 1350 BCE: Akhenaten, Nefertiti and the Amarna letters",
+    "wildcard": false,
+    "lede": "Today's anchor. Egypt is at the height of its New Kingdom empire, rich from Nubian gold and stretching into today's Israel, Lebanon and Syria. Around 1353 BCE, a new pharaoh does something shocking. He renames himself Akhenaten, sets aside Egypt's many gods to",
+    "words": 528
+   }
+  },
+  {
    "date": "2026-12-24",
    "news": {
     "path": "news/2026-12-24.md",
