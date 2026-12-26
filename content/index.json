@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "news": {
+    "path": "news/2026-12-26.md",
+    "title": "Daily Briefing: Saturday, December 26, 2026",
+    "top": [
+     "The Christmas truce ended Friday night, and about an hour later missiles hit Kyiv",
+     "Trump says he's \"not going to do a veto\" of the chip bill",
+     "Trump warned Iran it won't be \"around too long\" if it doesn't cooperate"
+    ],
+    "words": 762
+   },
+   "geography": {
+    "path": "geography/2026-12-26/snippet.md",
+    "title": "🌍 Country snippets: Saturday, December 26, 2026",
+    "countries": [
+     {
+      "name": "Pakistan",
+      "flag": "🇵🇰",
+      "map": "2026-12-26/pakistan.png",
+      "capital": "Islamabad, in the north, a planned city built in the 1960s. Karachi, on the coast, is the biggest city",
+      "why": "Pakistan, which borders Iran, brokered the Islamabad Memorandum, a US–Iran deal on a ceasefire and Hormuz shipping signed this summer. It was dropped in July, and diplomacy has stalled since, which is why the war is stuck in a stalemate."
+     },
+     {
+      "name": "Bahrain",
+      "flag": "🇧🇭",
+      "map": "2026-12-26/bahrain.png",
+      "capital": "Manama, on the northern tip of the main island",
+      "why": "Iran has been striking US bases in the Gulf, and Bahrain hosts the biggest US naval base there. It sits right across the Gulf from Iran."
+     }
+    ],
+    "words": 356
+   },
+   "history": {
+    "path": "history/2026-12-26.md",
+    "title": "Around 1200 BCE: The Bronze Age collapse",
+    "wildcard": false,
+    "lede": "Today's anchor. Remember the great-power club of the Amarna letters (slice 7), with its royal \"brothers,\" gold gifts and ships full of copper and tin? Within about 50 years, roughly 1200–1150 BCE, most of it falls apart. The Hittite capital is burned and aband",
+    "words": 538
+   }
+  },
+  {
    "date": "2026-12-25",
    "news": {
     "path": "news/2026-12-25.md",
