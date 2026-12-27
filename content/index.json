@@ -39,6 +39,11 @@
     "wildcard": true,
     "lede": "In the news this week: On Dec 24 the US and China extended their trade truce to July 2027, even as Congress passed a bipartisan bill to further restrict China's access to advanced AI chips, which President Trump says he'll sign. Cutting a rival off from techno",
     "words": 557
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-27/quiz.json",
+    "title": "Weekly quiz: week of December 27, 2026",
+    "questions": 15
    }
   },
   {

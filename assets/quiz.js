@@ -1,4 +1,4 @@
-// Interactive weekly geography quiz.
+// Interactive geography quiz (daily mini and Sunday weekly).
 // Part 1: one question per country, with the overview map on top and a zoomed map of the
 // country (neighbors labeled) plus four choices. Part 2: multiple-choice bonus questions.
 (() => {
@@ -118,7 +118,7 @@
     const proj = d3.geoEqualEarth().rotate([-center[0], 0]).fitExtent([[24, 24], [w - 24, h - 24]], fc);
     const path = d3.geoPath(proj);
     const svg = svgEl(w, h, "qmap overview");
-    svg.setAttribute("aria-label", "Overview map of this week's quiz countries");
+    svg.setAttribute("aria-label", "Overview map of this quiz's countries");
     add(svg, "path", { d: path({ type: "Sphere" }), class: "sea" });
     const quizSet = new Set(feats.filter(Boolean).map((f) => f.properties.name));
     for (const f of WORLD.features) {

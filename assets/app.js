@@ -1,7 +1,8 @@
 (() => {
   "use strict";
 
-  const view = document.getElementById("view");
+  function isMini(q) { return /^mini/i.test((q && q.title) || ""); }
+const view = document.getElementById("view");
   const TYPES = {
     news: { key: "news", label: "News briefing", short: "News", cls: "news" },
     world: { key: "geography", label: "Country snippets", short: "Countries", cls: "world" },
@@ -165,7 +166,7 @@
     if (day.quiz) {
       html += `
         <a class="card quiz" href="#/read/quiz/${date}">
-          <div class="kicker"><span class="dot"></span>Weekly quiz ${readMark("quiz", date)}</div>
+          <div class="kicker"><span class="dot"></span>${isMini(day.quiz) ? "Mini quiz" : "Weekly quiz"} ${readMark("quiz", date)}</div>
           <h2>${esc(day.quiz.title.replace(/^Weekly geography quiz:\s*/i, "Geography quiz: "))}</h2>
           <p class="lede">${esc(day.quiz.questions)} multiple-choice questions: spot each country on the map, then a few bonus questions.${quizBest(date)}</p>
         </a>`;
@@ -189,7 +190,7 @@
       <div class="reader quiz">
         <div class="readerbar">
           <a class="iconbtn" href="#/world" aria-label="Back">✕</a>
-          <div class="label"><b>Geography quiz</b><span>Week of ${esc(fmt(date, { month: "long", day: "numeric" }))}</span></div>
+          <div class="label"><b>${isMini(day.quiz) ? "Mini quiz" : "Weekly quiz"}</b><span>${isMini(day.quiz) ? "" : "Week of "}${esc(fmt(date, { month: "long", day: "numeric" }))}</span></div>
         </div>
         <div class="quizbody"></div>
       </div>`;
@@ -288,7 +289,7 @@
     view.innerHTML = `
       <div class="section-head"><h1>World</h1><p>${all.length} countries so far. Tap one to reread its snippet.</p></div>
       <input class="search" type="search" placeholder="Find a country or capital" value="${esc(q)}" aria-label="Find a country or capital">
-      ${quizzes.length ? `<div class="subhead">Weekly quizzes</div><div class="list">${quizzes.map((d) => rowHtml(`#/read/quiz/${d.date}`, d.date, d.quiz.title.replace(/^(Weekly )?geography quiz:\s*/i, "Quiz: "), (window.Quiz && window.Quiz.best(d.date)) ? `Best score ${window.Quiz.best(d.date).best} / ${window.Quiz.best(d.date).n}` : `${d.quiz.questions} questions · not taken yet`, isRead("quiz", d.date))).join("")}</div>` : ""}
+      ${quizzes.length ? `<div class="subhead">Quizzes</div><div class="list">${quizzes.map((d) => rowHtml(`#/read/quiz/${d.date}`, d.date, d.quiz.title.replace(/^(Weekly )?geography quiz:\s*/i, "Quiz: ").replace(/^Mini quiz:\s*/i, "Mini quiz · "), (window.Quiz && window.Quiz.best(d.date)) ? `Best score ${window.Quiz.best(d.date).best} / ${window.Quiz.best(d.date).n}` : `${d.quiz.questions} questions · not taken yet`, isRead("quiz", d.date))).join("")}</div>` : ""}
       <div class="subhead">Your countries</div>
       <div class="passport">
         ${shown.map((c) => `

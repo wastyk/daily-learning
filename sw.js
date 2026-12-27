@@ -1,6 +1,6 @@
 // Offline support: the app shell is cached; content is fetched fresh when online
 // and falls back to the last copy when offline.
-const SHELL = "daily-shell-v3";
+const SHELL = "daily-shell-v4";
 const CONTENT = "daily-content-v1";
 const SHELL_FILES = [
   "./",

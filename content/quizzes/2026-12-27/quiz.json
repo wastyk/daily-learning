@@ -1,0 +1,53 @@
+{
+  "title": "Weekly quiz: week of December 27, 2026",
+  "countries": [
+    "Bahrain",
+    "Turkey",
+    "Saudi Arabia",
+    "Syria",
+    "Japan",
+    "China",
+    "India",
+    "Bulgaria",
+    "Myanmar",
+    "Poland",
+    "Iraq",
+    "Philippines"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "What's the capital of Myanmar?",
+      "choices": [
+        "Yangon",
+        "Mandalay",
+        "Naypyidaw",
+        "Vientiane"
+      ],
+      "answer": 2,
+      "explain": "Naypyidaw is a purpose-built capital in the center, opened in 2005. Yangon is the old capital and still the biggest city; Vientiane is Laos's capital."
+    },
+    {
+      "q": "Which country controls the only sea route in and out of the Black Sea?",
+      "choices": [
+        "Turkey",
+        "Bulgaria",
+        "Greece",
+        "Georgia"
+      ],
+      "answer": 0,
+      "explain": "Ships have to pass Istanbul through the Bosporus and then the Dardanelles, both Turkish straits."
+    },
+    {
+      "q": "In 2010, China cut off rare-earth exports to which country during a dispute over islands?",
+      "choices": [
+        "South Korea",
+        "Taiwan",
+        "Vietnam",
+        "Japan"
+      ],
+      "answer": 3,
+      "explain": "The cutoff to Japan came during the Senkaku (Diaoyu) islands row, and pushed Japan to find other suppliers."
+    }
+  ]
+}
