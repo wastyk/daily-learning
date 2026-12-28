@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "news": {
+    "path": "news/2026-12-28.md",
+    "title": "Daily Briefing: Monday, December 28, 2026",
+    "top": [
+     "Trump reversed himself again on the chip bill",
+     "Darrell Steinberg's California Supreme Court confirmation hearing is today",
+     "Iran's nuclear chief says its program will continue \"stronger than before\""
+    ],
+    "words": 865
+   },
+   "geography": {
+    "path": "geography/2026-12-28/snippet.md",
+    "title": "🌍 Country snippets: Monday, December 28, 2026",
+    "countries": [
+     {
+      "name": "Lebanon",
+      "flag": "🇱🇧",
+      "map": "2026-12-28/lebanon.png",
+      "capital": "Beirut, on the coast, halfway up the country",
+      "why": "Israel killed a senior Hezbollah commander this weekend, and Iran condemned it. Lebanon is Iran's main foothold on Israel's border."
+     },
+     {
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "map": "2026-12-28/canada.png",
+      "capital": "Ottawa, in Ontario on the Quebec border. It isn't Toronto, which is the biggest city",
+      "why": "Higher US tariffs on Canadian cars take effect Jan. 1. The auto industries of Ontario and Michigan are closely tied together."
+     }
+    ],
+    "words": 341
+   },
+   "history": {
+    "path": "history/2026-12-28.md",
+    "title": "Around 1000 BCE: Phoenician traders, King David and the alphabet",
+    "wildcard": false,
+    "lede": "Today's anchor. In the gap left by the Bronze Age collapse (slice 8), small peoples on the eastern Mediterranean coast thrive. The Phoenicians, in port cities like Tyre, Sidon and Byblos in today's Lebanon, become the great sea traders of the age. Their ships ",
+    "words": 572
+   }
+  },
+  {
    "date": "2026-12-27",
    "news": {
     "path": "news/2026-12-27.md",
