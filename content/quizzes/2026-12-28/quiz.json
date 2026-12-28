@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Monday, December 28",
+  "countries": [
+    "Lebanon",
+    "Canada",
+    "Egypt",
+    "South Korea",
+    "North Korea"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "What's the capital of Canada?",
+      "choices": [
+        "Toronto",
+        "Montreal",
+        "Ottawa",
+        "Vancouver"
+      ],
+      "answer": 2,
+      "explain": "Ottawa sits in Ontario right on the Quebec border; Toronto is the biggest city but not the capital."
+    },
+    {
+      "q": "In Lebanon's power-sharing system, the president must be from which group?",
+      "choices": [
+        "Maronite Christian",
+        "Sunni Muslim",
+        "Shia Muslim",
+        "Druze"
+      ],
+      "answer": 0,
+      "explain": "The president is a Maronite Christian, the prime minister a Sunni Muslim, and the speaker of parliament a Shia Muslim."
+    }
+  ]
+}

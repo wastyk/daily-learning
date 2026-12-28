@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. In the gap left by the Bronze Age collapse (slice 8), small peoples on the eastern Mediterranean coast thrive. The Phoenicians, in port cities like Tyre, Sidon and Byblos in today's Lebanon, become the great sea traders of the age. Their ships ",
     "words": 572
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-28/quiz.json",
+    "title": "Mini quiz: Monday, December 28",
+    "questions": 7
    }
   },
   {
