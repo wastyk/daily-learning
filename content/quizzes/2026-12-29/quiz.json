@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Tuesday, December 29",
+  "countries": [
+    "Cuba",
+    "Finland",
+    "Taiwan",
+    "Moldova",
+    "Panama"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "Which year did Finland join NATO?",
+      "choices": [
+        "1949",
+        "2004",
+        "2023",
+        "2025"
+      ],
+      "answer": 2,
+      "explain": "Finland stayed neutral through the Cold War and joined NATO in 2023, after Russia invaded Ukraine."
+    },
+    {
+      "q": "Roughly how far is Cuba from Key West, Florida?",
+      "choices": [
+        "About 90 miles",
+        "About 300 miles",
+        "About 15 miles",
+        "About 600 miles"
+      ],
+      "answer": 0,
+      "explain": "Cuba lies about 90 miles south of Key West, with Havana on the northwest coast facing Florida."
+    }
+  ]
+}

@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. According to Greek tradition, in 776 BCE men gathered at the sanctuary of Zeus at Olympia for a footrace of one \"stadion,\" about 192 m (210 yards). The winner, a cook named Koroibos, is the first Olympic champion on record. The games came back ",
     "words": 537
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-29/quiz.json",
+    "title": "Mini quiz: Tuesday, December 29",
+    "questions": 7
    }
   },
   {
