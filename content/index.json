@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "news": {
+    "path": "news/2026-12-29.md",
+    "title": "Daily Briefing: Tuesday, December 29, 2026",
+    "top": [
+     "The US bombed Havana",
+     "Darrell Steinberg was confirmed 3–0 and sworn in to the California Supreme Court",
+     "LA's atmospheric river peaks Wednesday through Friday"
+    ],
+    "words": 1091
+   },
+   "geography": {
+    "path": "geography/2026-12-29/snippet.md",
+    "title": "🌍 Country snippets: Tuesday, December 29, 2026",
+    "countries": [
+     {
+      "name": "Cuba",
+      "flag": "🇨🇺",
+      "map": "2026-12-29/cuba.png",
+      "capital": "Havana, on the northwest coast facing Florida",
+      "why": "US F-35s struck a naval shipyard and military site in Havana on Monday. It's the most significant attack on Cuba since the 1961 Bay of Pigs invasion. Cuba cut diplomatic ties and called emergency UN sessions for today."
+     },
+     {
+      "name": "Finland",
+      "flag": "🇫🇮",
+      "map": "2026-12-29/finland.png",
+      "capital": "Helsinki, on the south coast",
+      "why": "Putin told Finland's president that a Russian cruise missile that entered Finnish airspace on Dec. 23 was a \"technical malfunction.\""
+     }
+    ],
+    "words": 370
+   },
+   "history": {
+    "path": "history/2026-12-29.md",
+    "title": "776 BCE: The first Olympic Games and the rise of the Greek city-state",
+    "wildcard": false,
+    "lede": "Today's anchor. According to Greek tradition, in 776 BCE men gathered at the sanctuary of Zeus at Olympia for a footrace of one \"stadion,\" about 192 m (210 yards). The winner, a cook named Koroibos, is the first Olympic champion on record. The games came back ",
+    "words": 537
+   }
+  },
+  {
    "date": "2026-12-28",
    "news": {
     "path": "news/2026-12-28.md",
