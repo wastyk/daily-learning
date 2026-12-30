@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. Around 550 BCE, Cyrus, a local king in southwestern Iran, overthrew his overlords the Medes. Within about 20 years he had built the biggest empire the world had yet seen. He took Lydia in Turkey, home of the fabulously rich King Croesus, around",
     "words": 545
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-30/quiz.json",
+    "title": "Mini quiz: Wednesday, December 30",
+    "questions": 7
    }
   },
   {

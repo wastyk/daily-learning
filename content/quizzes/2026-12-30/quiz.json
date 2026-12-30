@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Wednesday, December 30",
+  "countries": [
+    "Venezuela",
+    "United Kingdom",
+    "Pakistan",
+    "Israel",
+    "United Arab Emirates"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "Which country has the world's largest proven oil reserves?",
+      "choices": [
+        "Saudi Arabia",
+        "Russia",
+        "Venezuela",
+        "Iraq"
+      ],
+      "answer": 2,
+      "explain": "Venezuela's reserves, mostly heavy oil in the Orinoco Belt, are larger than even Saudi Arabia's."
+    },
+    {
+      "q": "The United Kingdom's only land border is with which country?",
+      "choices": [
+        "France",
+        "Ireland",
+        "Belgium",
+        "Norway"
+      ],
+      "answer": 1,
+      "explain": "Northern Ireland borders the Republic of Ireland; France is reached by the Channel Tunnel, not a land border."
+    }
+  ]
+}
