@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "news": {
+    "path": "news/2026-12-30.md",
+    "title": "Daily Briefing: Wednesday, December 30, 2026",
+    "top": [
+     "LA faces \"life-threatening flooding\" from New Year's Eve night through New Year's Day",
+     "The US defended its Cuba strike at an emergency UN Security Council meeting",
+     "Russia and Ukraine begin a 700-for-700 prisoner swap today"
+    ],
+    "words": 969
+   },
+   "geography": {
+    "path": "geography/2026-12-30/snippet.md",
+    "title": "🌍 Country snippets: Wednesday, December 30, 2026",
+    "countries": [
+     {
+      "name": "Venezuela",
+      "flag": "🇻🇪",
+      "map": "2026-12-30/venezuela.png",
+      "capital": "Caracas, in the mountains near the central coast",
+      "why": "At the UN, China linked the Cuba strike to the US operation against Venezuela, and Russia attacked the US \"Donroe Doctrine\" for Latin America. Venezuela was Cuba's main oil supplier for years, and the loss of that oil helps explain Cuba's blackouts."
+     },
+     {
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "map": "2026-12-30/uk.png",
+      "capital": "London, in southeast England",
+      "why": "At the emergency UN meeting, the UK said it had seen no evidence justifying the US strike on Cuba and couldn't support it. That's a rare break by Washington's closest ally."
+     }
+    ],
+    "words": 356
+   },
+   "history": {
+    "path": "history/2026-12-30.md",
+    "title": "Around 550 BCE: Cyrus the Great builds the Persian Empire",
+    "wildcard": false,
+    "lede": "Today's anchor. Around 550 BCE, Cyrus, a local king in southwestern Iran, overthrew his overlords the Medes. Within about 20 years he had built the biggest empire the world had yet seen. He took Lydia in Turkey, home of the fabulously rich King Croesus, around",
+    "words": 545
+   }
+  },
+  {
    "date": "2026-12-29",
    "news": {
     "path": "news/2026-12-29.md",
