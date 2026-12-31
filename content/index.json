@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. Around 500 BCE, in places with almost no contact with each other, people started asking the same big questions: How should we live? What makes a good ruler? Why do we suffer?",
     "words": 554
+   },
+   "quiz": {
+    "path": "quizzes/2026-12-31/quiz.json",
+    "title": "Mini quiz: Thursday, December 31",
+    "questions": 7
    }
   },
   {

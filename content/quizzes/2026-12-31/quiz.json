@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Thursday, December 31",
+  "countries": [
+    "Mexico",
+    "Haiti",
+    "Russia",
+    "Serbia",
+    "Kuwait"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "Which country shares the island of Hispaniola with Haiti?",
+      "choices": [
+        "Jamaica",
+        "Puerto Rico",
+        "Cuba",
+        "Dominican Republic"
+      ],
+      "answer": 3,
+      "explain": "Haiti covers the western third of Hispaniola and the Dominican Republic the rest; Cuba is about 50 miles away across the Windward Passage."
+    },
+    {
+      "q": "Which country is now the largest US trading partner?",
+      "choices": [
+        "Mexico",
+        "Canada",
+        "China",
+        "Japan"
+      ],
+      "answer": 0,
+      "explain": "Mexico has passed both Canada and China as the biggest US trading partner."
+    }
+  ]
+}
