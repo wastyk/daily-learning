@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "news": {
+    "path": "news/2026-12-31.md",
+    "title": "Daily Briefing: Thursday, December 31, 2026 (New Year's Eve)",
+    "top": [
+     "The Rose Parade is postponed for the first time ever because of weather",
+     "The White House formally notified Congress of the Cuba strikes under the War Powers Resolution",
+     "Ukraine's New Year truce is underway after one of the war's biggest swaps"
+    ],
+    "words": 911
+   },
+   "geography": {
+    "path": "geography/2026-12-31/snippet.md",
+    "title": "🌍 Country snippets: Thursday, December 31, 2026 (New Year's Eve)",
+    "countries": [
+     {
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "map": "2026-12-31/mexico.png",
+      "capital": "Mexico City, high in the central valley, one of the world's largest cities",
+      "why": "After Venezuela's oil dried up, Mexico became Cuba's key fuel supplier. Under US pressure, Sheinbaum paused those shipments in January. Mexico now has to balance its ties to the US against its long friendship with Havana."
+     },
+     {
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "map": "2026-12-31/haiti.png",
+      "capital": "Port-au-Prince, at the back of the big bay that gives Haiti its \"C\" shape",
+      "why": "The Windward Passage between Haiti and Cuba runs right past Guantánamo, which US forces are now \"postured\" to defend. Crises in both countries also push migrants toward the US."
+     }
+    ],
+    "words": 345
+   },
+   "history": {
+    "path": "history/2026-12-31.md",
+    "title": "Around 500 BCE: Buddha, Confucius, Athenian democracy and the Roman Republic",
+    "wildcard": false,
+    "lede": "Today's anchor. Around 500 BCE, in places with almost no contact with each other, people started asking the same big questions: How should we live? What makes a good ruler? Why do we suffer?",
+    "words": 554
+   }
+  },
+  {
    "date": "2026-12-30",
    "news": {
     "path": "news/2026-12-30.md",
