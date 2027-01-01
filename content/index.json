@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "news": {
+    "path": "news/2027-01-01.md",
+    "title": "Daily Briefing: Friday, January 1, 2027 (New Year's Day)",
+    "top": [
+     "Today is the peak of LA's storm",
+     "Trump met his Cabinet about new strikes on Iran",
+     "The New Year truce is largely holding in Ukraine"
+    ],
+    "words": 879
+   },
+   "geography": {
+    "path": "geography/2027-01-01/snippet.md",
+    "title": "🌍 Country snippets: Friday, January 1, 2027 🎆",
+    "countries": [
+     {
+      "name": "Azerbaijan",
+      "flag": "🇦🇿",
+      "map": "2027-01-01/azerbaijan.png",
+      "capital": "Baku, on a peninsula jutting into the Caspian",
+      "why": "Trump reportedly met his Cabinet about new strikes on Iran. Azerbaijan shares Iran's northern border and supplies Israel with oil, so Tehran watches it closely in any wider war."
+     },
+     {
+      "name": "Australia",
+      "flag": "🇦🇺",
+      "map": "2027-01-01/australia.png",
+      "capital": "Canberra, not Sydney. It was built as a compromise between Sydney and Melbourne",
+      "why": "The chip export law takes effect today, and China is threatening countermeasures. The first test is Jan. 10, when Beijing's pause on its rare-earth export controls runs out. If China cuts supply, Australia is the West's main backup."
+     }
+    ],
+    "words": 389
+   },
+   "history": {
+    "path": "history/2027-01-01.md",
+    "title": "431 BCE: The Peloponnesian War and Socrates",
+    "wildcard": false,
+    "lede": "Today's anchor. After the Greeks beat back the Persian invasions (the wars that started in slice 12), Athens got rich and powerful. It led an alliance of Greek cities, collected tribute from them, built the Parthenon, and became bossier and bossier. Sparta, a ",
+    "words": 538
+   }
+  },
+  {
    "date": "2026-12-31",
    "news": {
     "path": "news/2026-12-31.md",
