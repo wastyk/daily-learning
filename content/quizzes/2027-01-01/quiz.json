@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Friday, January 1",
+  "countries": [
+    "Azerbaijan",
+    "Australia",
+    "Nicaragua",
+    "Vietnam",
+    "Belarus"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "What's the capital of Australia?",
+      "choices": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ],
+      "answer": 1,
+      "explain": "Canberra was built as a compromise between rivals Sydney and Melbourne."
+    },
+    {
+      "q": "Azerbaijan sits on the shore of which sea?",
+      "choices": [
+        "Black Sea",
+        "Aral Sea",
+        "Mediterranean Sea",
+        "Caspian Sea"
+      ],
+      "answer": 3,
+      "explain": "Its capital, Baku, juts into the Caspian Sea, north of Iran."
+    }
+  ]
+}

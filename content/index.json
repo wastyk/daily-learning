@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. After the Greeks beat back the Persian invasions (the wars that started in slice 12), Athens got rich and powerful. It led an alliance of Greek cities, collected tribute from them, built the Parthenon, and became bossier and bossier. Sparta, a ",
     "words": 538
+   },
+   "quiz": {
+    "path": "quizzes/2027-01-01/quiz.json",
+    "title": "Mini quiz: Friday, January 1",
+    "questions": 7
    }
   },
   {
