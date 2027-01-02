@@ -1,0 +1,35 @@
+{
+  "title": "Mini quiz: Saturday, January 2",
+  "countries": [
+    "Jordan",
+    "Armenia",
+    "Iraq",
+    "Nepal",
+    "Philippines"
+  ],
+  "notes": {},
+  "bonus": [
+    {
+      "q": "Which was the first country to adopt Christianity as its state religion, in 301 AD?",
+      "choices": [
+        "Georgia",
+        "Ethiopia",
+        "Armenia",
+        "Greece"
+      ],
+      "answer": 2,
+      "explain": "Armenia made Christianity its state religion in 301 AD, before the Roman Empire did."
+    },
+    {
+      "q": "Which body of water along Jordan's border is the lowest point on land?",
+      "choices": [
+        "The Dead Sea",
+        "The Sea of Galilee",
+        "The Red Sea",
+        "Lake Assal"
+      ],
+      "answer": 0,
+      "explain": "The Dead Sea's shore is more than 1,400 feet below sea level."
+    }
+  ]
+}

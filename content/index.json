@@ -39,6 +39,11 @@
     "wildcard": false,
     "lede": "Today's anchor. In June 323 BCE, in Babylon, Alexander of Macedon died of a fever at 32. In just 11 years he had conquered the whole Persian Empire that Cyrus built (slice 11), from Egypt to Afghanistan, and pushed into the Punjab in today's Pakistan. He only ",
     "words": 534
+   },
+   "quiz": {
+    "path": "quizzes/2027-01-02/quiz.json",
+    "title": "Mini quiz: Saturday, January 2",
+    "questions": 7
    }
   },
   {
