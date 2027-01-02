@@ -1,6 +1,47 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "news": {
+    "path": "news/2027-01-02.md",
+    "title": "Daily Briefing: Saturday, January 2, 2027",
+    "top": [
+     "The Iran war has resumed in full",
+     "The New Year's storm flooded Southern California",
+     "The Ukraine New Year truce ended Friday"
+    ],
+    "words": 879
+   },
+   "geography": {
+    "path": "geography/2027-01-02/snippet.md",
+    "title": "🌍 Country snippets: Saturday, January 2, 2027",
+    "countries": [
+     {
+      "name": "Jordan",
+      "flag": "🇯🇴",
+      "map": "2027-01-02/jordan.png",
+      "capital": "Amman, in the northwest",
+      "why": "The State Department warned Americans against travel to Jordan and several Gulf states after the US and Israel restarted the Iran war. Iranian missiles aimed at Israel fly over Jordan."
+     },
+     {
+      "name": "Armenia",
+      "flag": "🇦🇲",
+      "map": "2027-01-02/armenia.png",
+      "capital": "Yerevan, in the west. Turkey's Mount Ararat towers over the city from across the border",
+      "why": "With its Turkish and Azerbaijani borders closed, Armenia depends on its short border with Iran as one of its only open routes to the world. A widening war next door puts that lifeline at risk."
+     }
+    ],
+    "words": 375
+   },
+   "history": {
+    "path": "history/2027-01-02.md",
+    "title": "323 BCE: Alexander the Great dies",
+    "wildcard": false,
+    "lede": "Today's anchor. In June 323 BCE, in Babylon, Alexander of Macedon died of a fever at 32. In just 11 years he had conquered the whole Persian Empire that Cyrus built (slice 11), from Egypt to Afghanistan, and pushed into the Punjab in today's Pakistan. He only ",
+    "words": 534
+   }
+  },
+  {
    "date": "2027-01-01",
    "news": {
     "path": "news/2027-01-01.md",
